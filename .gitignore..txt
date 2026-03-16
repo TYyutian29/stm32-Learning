@@ -1,0 +1,31 @@
+# Keil 输出文件
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+*.dep
+*.bak
+*.elf
+
+# 编译器生成文件夹
+Debug/
+DebugConfig/
+Listings/
+Objects/
+RTE/
+
+# IDE 配置文件
+*.uvguix.*
+*.uvoptx
+*.uvprojx.bak
+*.scvd
+
+# 其他系统文件
+*.DS_Store
+Thumbs.db
